@@ -1,0 +1,52 @@
+.services-hero {
+  background: url('https://images.pexels.com/photos/3184647/pexels-photo-3184647.jpeg?auto=compress&w=1400') center/cover no-repeat;
+  min-height: 420px;
+  padding: 90px 0 80px 0;
+}
+
+@media (max-width: 767px) {
+  .services-hero {
+    min-height: 250px;
+    padding: 60px 0 40px 0;
+  }
+}
+
+.service-card {
+  background: #fff;
+  border: 1px solid #e2e2e2;
+  transition: box-shadow 0.2s, border-color 0.2s;
+}
+.service-card:hover {
+  box-shadow: 0 3px 20px rgba(32,32,32,.08);
+  border-color: #ff4848;
+}
+
+.skills-section {
+  background: #f9f9f9;
+}
+.skills-content h2 {
+  font-size: 2.3rem;
+}
+.skills-visual img {
+  min-width: 250px;
+  max-width: 400px;
+}
+.contact-section {
+  background: #fff;
+  border-top: 1px solid #e2e2e2;
+}
+.contact-visual img {
+  display: block;
+  margin: 0 auto;
+}
+.contact-form-content h2 {
+  font-size: 2.1rem;
+}
+.contact-form-content a {
+  color: #e53935;
+  text-decoration: underline;
+}
+.contact-form-content a:hover {
+  color: #b71c1c;
+  text-decoration: none;
+}

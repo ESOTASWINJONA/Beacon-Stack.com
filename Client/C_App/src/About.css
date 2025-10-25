@@ -1,0 +1,84 @@
+.about-header span,
+.about-beliefs-section span {
+  font-weight: 600;
+  letter-spacing: 1px;
+  font-size: 1.1rem;
+}
+.about-header h1,
+.about-beliefs-section h2 {
+  font-family: 'Montserrat', Arial, sans-serif;
+  font-weight: 700;
+}
+.about-header p {
+  font-size: 1.13rem;
+  color: #232323;
+}
+.about-header-images {
+  position: relative;
+  min-height: 240px;
+}
+.about-img-header {
+  width: 180px;
+  margin-top: 24px;
+  margin-right: 18px;
+}
+.about-img-bulb {
+  width: 155px;
+  position: absolute;
+  bottom: 18px;
+  right: 18px;
+  box-shadow: 0 4px 22px rgba(0,0,0,0.10);
+  border: 3.5px solid #fff;
+  background: #fff;
+}
+
+.about-beliefs-section {
+  background: #f6f6f6;
+}
+.about-belief-card {
+  min-height: 188px;
+  cursor: pointer;
+  margin-bottom: 12px;
+  transition: box-shadow .18s;
+  border-radius: 18px;
+  border: 1.5px solid #ececec;
+}
+.about-belief-card:hover {
+  box-shadow: 0 6px 40px rgba(38,26,27,.15);
+  border-color: #ff4343;
+}
+.about-belief-label {
+  background: rgba(20,20,20,0.72);
+  color: #fff;
+  width: 100%;
+  min-height: 52px;
+  position: absolute;
+  left: 0; right: 0; top: 50%;
+  transform: translateY(-50%);
+  z-index: 2;
+  font-size: 1.12rem;
+  letter-spacing: 0.5px;
+  cursor: pointer;
+  transition: background .22s;
+  opacity: 0.93;
+}
+.about-belief-card:active .about-belief-label,
+.about-belief-label:active {
+  background: #ba1929;
+  opacity: 1;
+}
+.about-belief-details {
+  position: absolute;
+  left: 0; right: 0; bottom: 0; top: 0;
+  background: #fff;
+  color: #222;
+  opacity: 0.98;
+  z-index: 5;
+  text-align: left;
+  font-size: 1.07rem;
+  animation: detailsIn .35s;
+}
+@keyframes detailsIn {
+  from { opacity: 0; transform: translateY(12px);}
+  to   { opacity: 1; transform: translateY(0);}
+}

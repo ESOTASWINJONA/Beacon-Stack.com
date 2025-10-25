@@ -1,0 +1,91 @@
+.clients-page {
+  background: #f9f9f9;
+  width: 100%;
+}
+
+.case-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 32px;
+  justify-content: center;
+  font-size: 1.25rem;
+}
+
+.tab-link {
+  color: #393939;
+  font-weight: 500;
+  cursor: pointer;
+  letter-spacing: 0.02em;
+  transition: color 0.2s;
+  position: relative;
+}
+.tab-link.active {
+  color: #b20010;
+  font-weight: 700;
+}
+
+.case-img-box {
+  background: #fff;
+  border-radius: 14px;
+  border: 1px solid #ebebeb;
+  box-shadow: 0 1px 12px rgba(51,48,48,.07);
+  min-height: 225px;
+  display: flex;
+  align-items: stretch;
+  position: relative;
+}
+
+.case-overlay {
+  position: absolute;
+  left: 0; right: 0; bottom: 0;
+  background: linear-gradient(90deg,#3370c0 70%,#333c6e 100%);
+  width: 100%;
+  min-height: 86px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  padding: 16px 24px;
+  color: #fff;
+  opacity: 0.94;
+}
+
+.overlay-content {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+.case-tag {
+  font-size: 0.87rem;
+  opacity: 0.76;
+  letter-spacing: 2px;
+}
+.case-title {
+  font-size: 1.18rem;
+}
+
+.clients-banner {
+  background: #222;
+}
+
+.clients-footer {
+  font-size: 1rem;
+  letter-spacing: 0.02em;
+  margin-top: 32px;
+}
+
+@media (max-width: 767px) {
+  .case-img-box img {
+    min-height: 160px;
+    max-height: 160px;
+  }
+  .case-overlay {
+    min-height: 60px;
+    padding: 10px 14px;
+  }
+  .case-title {
+    font-size: 1rem;
+  }
+  .clients-banner h1 {
+    font-size: 2rem;
+  }
+}

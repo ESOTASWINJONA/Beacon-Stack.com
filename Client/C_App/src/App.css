@@ -1,0 +1,62 @@
+.hero-slide {
+  background: url('https://www.indiafilings.com/learn/wp-content/uploads/2019/10/National-Policy-on-Software-Products.jpg') center/cover no-repeat;
+  min-height: 70vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #fff;
+  padding: 0 15px;
+  text-shadow: 1px 1px 6px rgba(0,0,0,0.5);
+}
+
+.section-white {
+  background: #fff;
+}
+
+.section-grey {
+  background: #f5f5f5;
+}
+
+.section-red {
+  background-color: #06285c;
+}
+
+.section-dark {
+  background-color: #232323;
+}
+
+.footer-link {
+  color: #eee;
+  text-decoration: none;
+}
+
+.footer-link:hover {
+  color: #0b7aad;
+  text-decoration: underline;
+}
+
+.case-study-box {
+  background: #cfd8dc;
+  height: 180px;
+  border-radius: 8px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.partner-logo {
+  background: #eceff1;
+  padding: 20px 30px;
+  font-weight: 500;
+  border-radius: 6px;
+  user-select: none;
+}
+
+.progress-bar {
+  background-color: #3b64a1;
+}
+
+.col-md-44{
+  background-color: #0b7aad;
+  
+}
